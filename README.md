@@ -38,7 +38,7 @@ Estudos sobre GenAI, agentes e MCP.
 
 ## Notas publicas 
 
-- Dezembro de 2016 / [AgentsView](https://www.agentsview.io/)
+- Dezembro de 2026 / [AgentsView](https://www.agentsview.io/)
 > "AgentsView brings your AI coding sessions into one searchable archive. Browse recorded conversations from more than 60 agent formats, compare activity and costs, and reuse lessons from past work. The archive stays on your machine unless you turn on a feature that shares it." AgentsView
 
 - Novembro de 2026 / [Agent Package Manager](https://microsoft.github.io/apm/)
